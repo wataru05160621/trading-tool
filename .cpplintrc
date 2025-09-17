@@ -1,0 +1,6 @@
+set noparent
+filter=-build/include_what_you_use,-build/include_order,-build/c++11,-runtime/int,-whitespace/braces,-legal/copyright
+linelength=120
+extensions=mq4,mq5
+headers=h,hpp
+exclude_files=

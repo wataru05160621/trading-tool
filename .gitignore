@@ -1,0 +1,38 @@
+# Node / npm artifacts
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Python bytecode / metadata
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editor settings generated locally
+.vscode/
+.idea/
+.DS_Store
+
+# MetaTrader compiled outputs
+*.ex4
+*.ex5
+*.ex4.log
+*.ex5.log
+*.hst
+*.mqh.ex4
+*.mqh.ex5
+
+# Prettier cache
+.prettier-cache/
+
+# cpplint cache (if used)
+.cpplint-cache/
+
+# Backup files
+*~
+*.bak

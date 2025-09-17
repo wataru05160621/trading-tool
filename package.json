@@ -1,0 +1,13 @@
+{
+  "name": "trading-tool",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint:mql": "scripts/lint_mql.py",
+    "format": "prettier --write \"src/**/*.{mq4,mq5}\"",
+    "format:check": "prettier --check \"src/**/*.{mq4,mq5}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5"
+  }
+}
